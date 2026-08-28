@@ -4,8 +4,8 @@ import GalleryLightbox, { type GalleryItem } from "@/components/GalleryLightbox"
 import { hasAsset } from "@/lib/assets";
 
 // Fill in once the client provides them (see README §7 / §3 asset checklist).
-const PHONE = "";
-const EMAIL = "";
+const PHONE = "+49 30 707 130 145";
+const EMAIL = "b.klempel@sound-service.eu";
 
 const GALLERY_COUNT = 8;
 
@@ -197,7 +197,7 @@ export default function Home() {
                 {EMAIL}
               </a>
             ) : (
-              <span className="text-muted">[E-Mail]</span>
+              <span className="text-muted">b.klempel@sound-service.eu</span>
             )}
           </p>
           <p className="text-sm text-muted">Auf Wunsch persönliche Vorführung.</p>
