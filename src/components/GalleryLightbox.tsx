@@ -9,11 +9,6 @@ export type GalleryItem = {
   available: boolean;
 };
 
-/**
- * Calm image grid with an optional lightbox. Availability is resolved
- * server-side (see page.tsx) since this client component can't touch the
- * filesystem to check which assets have been uploaded yet.
- */
 export default function GalleryLightbox({ items }: { items: GalleryItem[] }) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const open = openIndex !== null ? items[openIndex] : null;
@@ -35,9 +30,8 @@ export default function GalleryLightbox({ items }: { items: GalleryItem[] }) {
             key={item.src}
             type="button"
             onClick={() => item.available && setOpenIndex(i)}
-            className={`group relative aspect-[4/5] overflow-hidden bg-white/[0.03] ${
-              item.available ? "cursor-zoom-in" : "cursor-default"
-            }`}
+            className={`group relative aspect-[4/5] overflow-hidden bg-white/[0.03] ${item.available ? "cursor-zoom-in" : "cursor-default"
+              }`}
             aria-label={item.available ? `${item.alt} — open larger view` : undefined}
             disabled={!item.available}
           >

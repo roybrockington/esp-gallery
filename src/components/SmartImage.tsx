@@ -13,11 +13,6 @@ type SmartImageProps =
   | (BaseProps & { fill: true; width?: never; height?: never })
   | (BaseProps & { fill?: false; width: number; height: number });
 
-/**
- * Renders the real image from /public when it exists, otherwise a quiet
- * placeholder naming the expected filename — so the layout is scaffolded
- * even for assets the client hasn't delivered yet.
- */
 export default function SmartImage(props: SmartImageProps) {
   const { src, alt, className = "", sizes, priority } = props;
 
