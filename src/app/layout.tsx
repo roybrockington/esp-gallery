@@ -15,7 +15,7 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   title: "ESP Gallery Guitars",
-  description: "Etwas, das nicht jeder haben kann.",
+  description: "handgefertigte gitarrenkznstbaus Japan",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
